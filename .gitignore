@@ -1,0 +1,18 @@
+# Ignore build outputs
+/target/
+*.jar
+nohup.out
+
+# IDE and OS files
+.idea/
+.DS_Store
+
+# Maven wrapper
+.mvn/
+
+# Logs
+*.log
+
+# Ignore outputs directory (if not needed in git)
+/outputs/
+
